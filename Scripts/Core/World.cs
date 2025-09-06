@@ -226,9 +226,8 @@ namespace Core
 
             if (biomeObject != null)
             {
-                terrainHeight = Mathf.FloorToInt(biomeObject.terrainHeight *
-                                                 Noise.Get2DPerlin(new Vector2(pos.x, pos.z), 0, biomeObject.terrainScale))
-                                + biomeObject.solidGroundHeight;
+                terrainHeight = Mathf.FloorToInt(biomeObject.terrainHeight * Noise.Get2DPerlin(new Vector2(pos.x, pos.z), 0, biomeObject.terrainScale)) 
+                + biomeObject.solidGroundHeight;
                 solidGroundHeight = biomeObject.solidGroundHeight;
                 terrainScale = biomeObject.terrainScale;
             }

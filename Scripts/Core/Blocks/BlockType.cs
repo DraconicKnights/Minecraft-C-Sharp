@@ -1,8 +1,9 @@
+using System;
 using UnityEngine;
 
 namespace Core.Blocks
 {
-    [System.Serializable]
+    [Serializable]
     public class BlockType
     {
         [Header("Block Core Values")]
@@ -41,13 +42,13 @@ namespace Core.Blocks
         public Vector2 GetTextureOffset(int faceIndex)
         {
             byte textureId = GetTextureID(faceIndex);
-            float y = textureId / Core.Voxel.VoxelData.TextureAtlasSizeInBlocks;
-            float x = textureId - (y * Core.Voxel.VoxelData.TextureAtlasSizeInBlocks);
+            float y = textureId / Voxel.VoxelData.TextureAtlasSizeInBlocks;
+            float x = textureId - (y * Voxel.VoxelData.TextureAtlasSizeInBlocks);
             
-            x *= Core.Voxel.VoxelData.NormalizedBlockTextureSize;
-            y *= Core.Voxel.VoxelData.NormalizedBlockTextureSize;
+            x *= Voxel.VoxelData.NormalizedBlockTextureSize;
+            y *= Voxel.VoxelData.NormalizedBlockTextureSize;
             
-            y = 1f - y - Core.Voxel.VoxelData.NormalizedBlockTextureSize;
+            y = 1f - y - Voxel.VoxelData.NormalizedBlockTextureSize;
             
             return new Vector2(x, y);
         }

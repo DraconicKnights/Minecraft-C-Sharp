@@ -3,6 +3,9 @@ using UnityEngine;
 
 namespace Core.Chunks
 {
+    /// <summary>
+    /// ChunkCoordinates
+    /// </summary>
     public class ChunkCoordinates
     {
         public int X;

@@ -2,10 +2,17 @@ using System.Collections.Generic;
 
 namespace Core.Blocks
 {
+    /// <summary>
+    /// BlockTypeRegistry
+    /// Home of block types
+    /// </summary>
     public static class BlockTypeRegistry
     {
-        public static Dictionary<byte, BlockType> BlockTypes = new Dictionary<byte, BlockType>();
+        public static Dictionary<byte, BlockType> BlockTypes = new();
 
+        /// <summary>
+        /// Block Types are registered here.
+        /// </summary>
         static BlockTypeRegistry()
         {
             BlockTypes.Add(0, new BlockType()
@@ -130,6 +137,8 @@ namespace Core.Blocks
         
         /// <summary>
         /// Returns the block type by it's identifier.
+        /// We use bytes as they are better for storing with networking
+        /// We can use a total type of 256 blocks
         /// </summary>
         public static BlockType GetBlockType(byte id)
         {

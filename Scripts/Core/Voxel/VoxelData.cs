@@ -3,6 +3,10 @@ using UnityEngine;
 
 namespace Core.Voxel
 {
+    /// <summary>
+    /// VoxelData
+    /// This is used for the core values of the voxel engine.
+    /// </summary>
     public class VoxelData
     {
         public const int ChunkWidth = 32;
